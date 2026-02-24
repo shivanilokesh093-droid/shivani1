@@ -7,3 +7,7 @@ if n.isdigit():
     print(f"Factorial of {n} is {fact}")
 else:
     print("Error: Please enter a valid non-negative integer.")
+
+a=12
+b=45
+print(a+b)
